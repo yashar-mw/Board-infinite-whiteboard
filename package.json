@@ -1,0 +1,13 @@
+{
+  "name": "board",
+  "version": "1.0.0",
+  "description": "An infinite whiteboard with per-user saved boards and a draggable calculator.",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

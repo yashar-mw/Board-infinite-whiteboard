@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your Board whiteboard.">
+  <title>Sign in · Board</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+  <main class="login-page" id="login-page">
+    <div class="login-card">
+      <div class="login-brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Board</span>
+      </div>
+      <p class="login-subtitle">Your infinite whiteboard, saved per account.</p>
+
+      <div class="tabs" role="tablist" aria-label="Sign in or create an account">
+        <button type="button" class="tab-btn tab-active" role="tab" aria-selected="true" id="tab-login">Log in</button>
+        <button type="button" class="tab-btn" role="tab" aria-selected="false" id="tab-signup">Sign up</button>
+      </div>
+
+      <!-- Log in form -->
+      <form id="form-login" class="form-panel form-active" novalidate>
+        <div class="field">
+          <label for="login-username">Username</label>
+          <input type="text" id="login-username" name="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="login-password">Password</label>
+          <input type="password" id="login-password" name="password" autocomplete="current-password" required>
+        </div>
+        <div class="field field--remember">
+          <input type="checkbox" id="login-remember" name="rememberMe">
+          <label for="login-remember">Remember me (stay signed in for 30 days)</label>
+        </div>
+        <div class="field error" id="login-error" style="display:none;"></div>
+        <button type="submit" class="btn btn-primary" id="btn-login">Log in</button>
+      </form>
+
+      <!-- Sign up form -->
+      <form id="form-signup" class="form-panel" novalidate>
+        <div class="field">
+          <label for="signup-name">Name</label>
+          <input type="text" id="signup-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="signup-username">Username</label>
+          <input type="text" id="signup-username" name="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="signup-password">Password</label>
+          <input type="password" id="signup-password" name="password" autocomplete="new-password" required>
+          <div class="password-hints" id="signup-hints">
+            <ul>
+              <li id="hint-length">At least 8 characters</li>
+              <li id="hint-upper">One uppercase letter (A-Z)</li>
+              <li id="hint-lower">One lowercase letter (a-z)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="field">
+          <label for="signup-confirm">Confirm password</label>
+          <input type="password" id="signup-confirm" name="confirmPassword" autocomplete="new-password" required>
+        </div>
+        <div class="field error" id="signup-error" style="display:none;"></div>
+        <button type="submit" class="btn btn-primary" id="btn-signup">Create account</button>
+      </form>
+
+      <p class="login-footer">
+        Already have an account? <a href="#" id="link-to-login">Log in</a>
+      </p>
+    </div>
+  </main>
+
+  <script src="login.js"></script>
+</body>
+</html>
